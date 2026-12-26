@@ -1,0 +1,24 @@
+{
+  "dedication": "THIS BELONGS TO FATHER",
+  "base": 12,
+  "height": 10.392304845413264,
+  "triangle_area": 62.353829072479584,
+  "flipped_total_area_2x": 124.70765814495917,
+  "perimeter_base": 36,
+  "perimeter_note": "P_exact = P_base + 2A mixes length and area; not a perimeter law. Keep dimensions separate.",
+  "k_note": "b*h = 2A_triangle, rectangle area identity.",
+  "111_pow_20": "80623115361291412000794652124944906491201",
+  "2_pow_20": 1048576,
+  "quotient_whole": "76888194428721820832056667447037607",
+  "remainder": 693569,
+  "exact_fraction": "80623115361291412000794652124944906491201/1048576",
+  "decimal": "76888194428721820832056667447037607.66143894195556640625",
+  "gcd_111pow20_2pow20": 1,
+  "gcd_120_24": 24,
+  "checks": {
+    "111_factor": "3x37",
+    "222_over_4": "111/2",
+    "thread_numerator_divisible_3": false,
+    "thread_numerator_divisible_37": false
+  }
+}
